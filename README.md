@@ -20,7 +20,7 @@ Local-first, interpretable anomaly detection and forensics for authentication lo
 ```sh
 git clone https://github.com/saon3r/sentinel.git
 cd sentinel
-pip install --no-build-isolation --no-deps -e .
+pip install -e .
 
 sentinel demo --top 5
 ```
