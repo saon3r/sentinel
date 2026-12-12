@@ -1,52 +1,53 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="340" viewBox="0 0 1000 340">
-<title>Sentinel demo | hourly distance from baseline on 8 January 2026 UTC</title>
-<rect width="1000" height="340" rx="14" fill="#090e16"/>
-<g font-family="Arial, Helvetica, sans-serif" fill="#eff5ff">
-<text x="42" y="52" font-size="32" font-weight="700">Sentinel</text>
-<text x="42" y="84" font-size="18" fill="#b3c2d6">Distance from baseline by hour</text>
-<text x="955" y="51" text-anchor="end" font-size="17" fill="#a2c6ff" font-family="monospace">SYNTHETIC LOG / UTC</text>
-<path d="M75 282.0h880" stroke="#243040"/>
-<text x="60" y="287.0" font-size="15" text-anchor="end" fill="#97a9c1">0</text>
-<path d="M75 239.0h880" stroke="#243040"/>
-<text x="60" y="244.0" font-size="15" text-anchor="end" fill="#97a9c1">10</text>
-<path d="M75 196.0h880" stroke="#243040"/>
-<text x="60" y="201.0" font-size="15" text-anchor="end" fill="#97a9c1">20</text>
-<path d="M75 153.0h880" stroke="#243040"/>
-<text x="60" y="158.0" font-size="15" text-anchor="end" fill="#97a9c1">30</text>
-<path d="M75 110.0h880" stroke="#243040"/>
-<text x="60" y="115.0" font-size="15" text-anchor="end" fill="#97a9c1">40</text>
-<rect x="79.0" y="280.47" width="27" height="1.53" fill="#869ab4" rx="2"/>
-<text x="92.0" y="311" text-anchor="middle" fill="#a9b9cf" font-size="16">00:00</text>
-<rect x="115.6" y="276.08" width="27" height="5.92" fill="#869ab4" rx="2"/>
-<rect x="152.2" y="274.41" width="27" height="7.59" fill="#869ab4" rx="2"/>
-<rect x="188.8" y="192.92" width="27" height="89.08" fill="#599aff" rx="2"/>
-<text x="201.8" y="311" text-anchor="middle" fill="#a9b9cf" font-size="16">03:00</text>
-<text x="228.8" y="207.9" font-size="18">Failure rate  /  20.72</text>
-<rect x="225.4" y="278.76" width="27" height="3.24" fill="#869ab4" rx="2"/>
-<rect x="262.0" y="278.26" width="27" height="3.74" fill="#869ab4" rx="2"/>
-<rect x="298.6" y="278.39" width="27" height="3.61" fill="#869ab4" rx="2"/>
-<text x="311.6" y="311" text-anchor="middle" fill="#a9b9cf" font-size="16">06:00</text>
-<rect x="335.2" y="278.81" width="27" height="3.19" fill="#869ab4" rx="2"/>
-<rect x="371.8" y="278.14" width="27" height="3.86" fill="#869ab4" rx="2"/>
-<rect x="408.4" y="277.59" width="27" height="4.41" fill="#869ab4" rx="2"/>
-<text x="421.4" y="311" text-anchor="middle" fill="#a9b9cf" font-size="16">09:00</text>
-<rect x="445.0" y="280.72" width="27" height="1.28" fill="#869ab4" rx="2"/>
-<rect x="481.6" y="280.61" width="27" height="1.39" fill="#869ab4" rx="2"/>
-<rect x="518.2" y="280.94" width="27" height="1.06" fill="#869ab4" rx="2"/>
-<text x="531.2" y="311" text-anchor="middle" fill="#a9b9cf" font-size="16">12:00</text>
-<rect x="554.8" y="272.35" width="27" height="9.65" fill="#869ab4" rx="2"/>
-<rect x="591.4" y="280.37" width="27" height="1.63" fill="#869ab4" rx="2"/>
-<rect x="628.0" y="113.74" width="27" height="168.26" fill="#599aff" rx="2"/>
-<text x="641.0" y="311" text-anchor="middle" fill="#a9b9cf" font-size="16">15:00</text>
-<text x="668.0" y="128.7" font-size="18">Distinct sources  /  39.13</text>
-<rect x="664.6" y="280.72" width="27" height="1.28" fill="#869ab4" rx="2"/>
-<rect x="701.2" y="279.98" width="27" height="2.02" fill="#869ab4" rx="2"/>
-<rect x="737.8" y="280.44" width="27" height="1.56" fill="#869ab4" rx="2"/>
-<text x="750.8" y="311" text-anchor="middle" fill="#a9b9cf" font-size="16">18:00</text>
-<rect x="774.4" y="277.60" width="27" height="4.40" fill="#869ab4" rx="2"/>
-<rect x="811.0" y="279.74" width="27" height="2.26" fill="#869ab4" rx="2"/>
-<rect x="847.6" y="279.79" width="27" height="2.21" fill="#869ab4" rx="2"/>
-<text x="860.6" y="311" text-anchor="middle" fill="#a9b9cf" font-size="16">21:00</text>
-<rect x="884.2" y="278.18" width="27" height="3.82" fill="#869ab4" rx="2"/>
-<rect x="920.8" y="279.93" width="27" height="2.07" fill="#869ab4" rx="2"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="320" viewBox="0 0 960 320">
+<title>Sentinel ensemble anomaly score over 24 UTC hours</title>
+<rect width="960" height="320" rx="10" fill="#111214"/>
+<g font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" fill="#f0efec">
+<text x="36" y="42" font-size="22" font-weight="700">Sentinel — Hourly Anomaly Score</text>
+<text x="36" y="64" font-size="13" fill="#9a9da3">Ensemble detector (k-NN MAD + EWMA) across 24 UTC hours · 3 injected attack patterns</text>
+<text x="924" y="42" text-anchor="end" font-size="12" fill="#ff5a2c" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">SEED=23 / LOCAL</text>
+<path d="M68 266.0H924" stroke="#24262b" stroke-width="1"/>
+<text x="56" y="270.0" text-anchor="end" font-size="12" fill="#7c8088">0</text>
+<path d="M68 219.8H924" stroke="#24262b" stroke-width="1"/>
+<text x="56" y="223.8" text-anchor="end" font-size="12" fill="#7c8088">20</text>
+<path d="M68 173.5H924" stroke="#24262b" stroke-width="1"/>
+<text x="56" y="177.5" text-anchor="end" font-size="12" fill="#7c8088">40</text>
+<path d="M68 127.2H924" stroke="#24262b" stroke-width="1"/>
+<text x="56" y="131.2" text-anchor="end" font-size="12" fill="#7c8088">60</text>
+<path d="M68 81.0H924" stroke="#24262b" stroke-width="1"/>
+<text x="56" y="85.0" text-anchor="end" font-size="12" fill="#7c8088">80</text>
+<rect x="76.0" y="257.3" width="24.0" height="8.7" rx="2" fill="#4b4f58"/>
+<text x="88.0" y="290" text-anchor="middle" font-size="12" fill="#8b8f97">00:00</text>
+<rect x="111.3" y="258.9" width="24.0" height="7.1" rx="2" fill="#4b4f58"/>
+<rect x="146.7" y="257.8" width="24.0" height="8.2" rx="2" fill="#4b4f58"/>
+<rect x="182.0" y="196.3" width="24.0" height="69.7" rx="2" fill="#ff5a2c"/>
+<text x="194.0" y="290" text-anchor="middle" font-size="12" fill="#8b8f97">03:00</text>
+<text x="182.0" y="188.3" text-anchor="start" font-size="12" font-weight="600" fill="#f0efec">failure_rate (30.2)</text>
+<rect x="217.3" y="259.6" width="24.0" height="6.4" rx="2" fill="#4b4f58"/>
+<rect x="252.7" y="260.1" width="24.0" height="5.9" rx="2" fill="#4b4f58"/>
+<rect x="288.0" y="262.2" width="24.0" height="3.8" rx="2" fill="#4b4f58"/>
+<text x="300.0" y="290" text-anchor="middle" font-size="12" fill="#8b8f97">06:00</text>
+<rect x="323.3" y="259.7" width="24.0" height="6.3" rx="2" fill="#4b4f58"/>
+<rect x="358.7" y="259.0" width="24.0" height="7.0" rx="2" fill="#4b4f58"/>
+<rect x="394.0" y="261.1" width="24.0" height="4.9" rx="2" fill="#4b4f58"/>
+<text x="406.0" y="290" text-anchor="middle" font-size="12" fill="#8b8f97">09:00</text>
+<rect x="429.3" y="261.2" width="24.0" height="4.8" rx="2" fill="#4b4f58"/>
+<rect x="464.7" y="257.2" width="24.0" height="8.8" rx="2" fill="#4b4f58"/>
+<rect x="500.0" y="260.1" width="24.0" height="5.9" rx="2" fill="#4b4f58"/>
+<text x="512.0" y="290" text-anchor="middle" font-size="12" fill="#8b8f97">12:00</text>
+<rect x="535.3" y="259.8" width="24.0" height="6.2" rx="2" fill="#4b4f58"/>
+<rect x="570.7" y="259.7" width="24.0" height="6.3" rx="2" fill="#4b4f58"/>
+<rect x="606.0" y="181.1" width="24.0" height="84.9" rx="2" fill="#ff5a2c"/>
+<text x="618.0" y="290" text-anchor="middle" font-size="12" fill="#8b8f97">15:00</text>
+<text x="606.0" y="173.1" text-anchor="start" font-size="12" font-weight="600" fill="#f0efec">sources (36.7)</text>
+<rect x="641.3" y="260.6" width="24.0" height="5.4" rx="2" fill="#4b4f58"/>
+<rect x="676.7" y="261.5" width="24.0" height="4.5" rx="2" fill="#4b4f58"/>
+<rect x="712.0" y="261.8" width="24.0" height="4.2" rx="2" fill="#4b4f58"/>
+<text x="724.0" y="290" text-anchor="middle" font-size="12" fill="#8b8f97">18:00</text>
+<rect x="747.3" y="260.8" width="24.0" height="5.2" rx="2" fill="#4b4f58"/>
+<rect x="782.7" y="259.3" width="24.0" height="6.7" rx="2" fill="#4b4f58"/>
+<rect x="818.0" y="93.6" width="24.0" height="172.4" rx="2" fill="#ff5a2c"/>
+<text x="830.0" y="290" text-anchor="middle" font-size="12" fill="#8b8f97">21:00</text>
+<text x="842.0" y="85.6" text-anchor="end" font-size="12" font-weight="600" fill="#f0efec">burst_ratio (74.5)</text>
+<rect x="853.3" y="261.6" width="24.0" height="4.4" rx="2" fill="#4b4f58"/>
+<rect x="888.7" y="257.7" width="24.0" height="8.3" rx="2" fill="#4b4f58"/>
 </g></svg>
