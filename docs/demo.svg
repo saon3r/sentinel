@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="340" viewBox="0 0 1000 340">
+<title>Sentinel demo | hourly distance from baseline on 8 January 2026 UTC</title>
+<rect width="1000" height="340" rx="14" fill="#090e16"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#eff5ff">
+<text x="42" y="52" font-size="32" font-weight="700">Sentinel</text>
+<text x="42" y="84" font-size="18" fill="#b3c2d6">Distance from baseline by hour</text>
+<text x="955" y="51" text-anchor="end" font-size="17" fill="#a2c6ff" font-family="monospace">SYNTHETIC LOG / UTC</text>
+<path d="M75 282.0h880" stroke="#243040"/>
+<text x="60" y="287.0" font-size="15" text-anchor="end" fill="#97a9c1">0</text>
+<path d="M75 239.0h880" stroke="#243040"/>
+<text x="60" y="244.0" font-size="15" text-anchor="end" fill="#97a9c1">10</text>
+<path d="M75 196.0h880" stroke="#243040"/>
+<text x="60" y="201.0" font-size="15" text-anchor="end" fill="#97a9c1">20</text>
+<path d="M75 153.0h880" stroke="#243040"/>
+<text x="60" y="158.0" font-size="15" text-anchor="end" fill="#97a9c1">30</text>
+<path d="M75 110.0h880" stroke="#243040"/>
+<text x="60" y="115.0" font-size="15" text-anchor="end" fill="#97a9c1">40</text>
+<rect x="79.0" y="280.47" width="27" height="1.53" fill="#869ab4" rx="2"/>
+<text x="92.0" y="311" text-anchor="middle" fill="#a9b9cf" font-size="16">00:00</text>
+<rect x="115.6" y="276.08" width="27" height="5.92" fill="#869ab4" rx="2"/>
+<rect x="152.2" y="274.41" width="27" height="7.59" fill="#869ab4" rx="2"/>
+<rect x="188.8" y="192.92" width="27" height="89.08" fill="#599aff" rx="2"/>
+<text x="201.8" y="311" text-anchor="middle" fill="#a9b9cf" font-size="16">03:00</text>
+<text x="228.8" y="207.9" font-size="18">Failure rate  /  20.72</text>
+<rect x="225.4" y="278.76" width="27" height="3.24" fill="#869ab4" rx="2"/>
+<rect x="262.0" y="278.26" width="27" height="3.74" fill="#869ab4" rx="2"/>
+<rect x="298.6" y="278.39" width="27" height="3.61" fill="#869ab4" rx="2"/>
+<text x="311.6" y="311" text-anchor="middle" fill="#a9b9cf" font-size="16">06:00</text>
+<rect x="335.2" y="278.81" width="27" height="3.19" fill="#869ab4" rx="2"/>
+<rect x="371.8" y="278.14" width="27" height="3.86" fill="#869ab4" rx="2"/>
+<rect x="408.4" y="277.59" width="27" height="4.41" fill="#869ab4" rx="2"/>
+<text x="421.4" y="311" text-anchor="middle" fill="#a9b9cf" font-size="16">09:00</text>
+<rect x="445.0" y="280.72" width="27" height="1.28" fill="#869ab4" rx="2"/>
+<rect x="481.6" y="280.61" width="27" height="1.39" fill="#869ab4" rx="2"/>
+<rect x="518.2" y="280.94" width="27" height="1.06" fill="#869ab4" rx="2"/>
+<text x="531.2" y="311" text-anchor="middle" fill="#a9b9cf" font-size="16">12:00</text>
+<rect x="554.8" y="272.35" width="27" height="9.65" fill="#869ab4" rx="2"/>
+<rect x="591.4" y="280.37" width="27" height="1.63" fill="#869ab4" rx="2"/>
+<rect x="628.0" y="113.74" width="27" height="168.26" fill="#599aff" rx="2"/>
+<text x="641.0" y="311" text-anchor="middle" fill="#a9b9cf" font-size="16">15:00</text>
+<text x="668.0" y="128.7" font-size="18">Distinct sources  /  39.13</text>
+<rect x="664.6" y="280.72" width="27" height="1.28" fill="#869ab4" rx="2"/>
+<rect x="701.2" y="279.98" width="27" height="2.02" fill="#869ab4" rx="2"/>
+<rect x="737.8" y="280.44" width="27" height="1.56" fill="#869ab4" rx="2"/>
+<text x="750.8" y="311" text-anchor="middle" fill="#a9b9cf" font-size="16">18:00</text>
+<rect x="774.4" y="277.60" width="27" height="4.40" fill="#869ab4" rx="2"/>
+<rect x="811.0" y="279.74" width="27" height="2.26" fill="#869ab4" rx="2"/>
+<rect x="847.6" y="279.79" width="27" height="2.21" fill="#869ab4" rx="2"/>
+<text x="860.6" y="311" text-anchor="middle" fill="#a9b9cf" font-size="16">21:00</text>
+<rect x="884.2" y="278.18" width="27" height="3.82" fill="#869ab4" rx="2"/>
+<rect x="920.8" y="279.93" width="27" height="2.07" fill="#869ab4" rx="2"/>
+</g></svg>
